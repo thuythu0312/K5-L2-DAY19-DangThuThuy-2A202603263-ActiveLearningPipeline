@@ -1,7 +1,4 @@
 # Báo cáo Day 19 · Active learning
-
-Bản nộp phần đã hoàn thành gồm bộ test đã chốt, baseline COCO và model sau vòng 0. Model đã chọn ảnh cho vòng 1. Vòng 1 và vòng 2 chưa có kết quả huấn luyện.
-
 ## 1. Dữ liệu
 
 - **Weight khởi tạo** `yolo26n.pt` huấn luyện sẵn trên COCO.
